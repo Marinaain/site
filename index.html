@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marina Fain Architectural Service LLC | Premier Leisure Architecture</title>
+    <meta name="description" content="Specialized architectural planning and design for the amusement, recreation, and leisure industries. Based in Denver, CO.">
+    <style>
+        /* * ==========================================
+         * CORE VARIABLES & RESET
+         * ==========================================
+         */
+        :root {
+            --primary-color: #2C3E50;
+            --secondary-color: #E67E22;
+            --accent-color: #34495E;
+            --text-dark: #333333;
+            --text-light: #7f8c8d;
+            --white: #ffffff;
+            --bg-light: #f9f9f9;
+            --bg-dark: #1a1a1a;
+            --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            --spacing-unit: 8px;
+            --container-width: 1200px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* * ==========================================
+         * TYPOGRAPHY
+         * ==========================================
+         */
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        h1 { font-size: 3.5rem; line-height: 1.2; }
+        h2 { font-size: 2.5rem; position: relative; padding-bottom: 15px; }
+        h3 { font-size: 1.5rem; }
+        p { margin-bottom: 1.5rem; color: var(--text-light); }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--secondary-color);
+            margin: 15px auto 0;
+        }
+
+        /* * ==========================================
+         * LAYOUT UTILITIES
+         * ==========================================
+         */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            align-items: center;
+        }
+
+        /* * ==========================================
+         * HEADER & NAVIGATION
+         * ==========================================
+         */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* * ==========================================
+         * BLOCK 1: MAIN SCREEN (HERO)
+         * ==========================================
+         */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding-top: 80px; 
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: #ecf0f1;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: var(--secondary-color);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #d35400;
+            transform: translateY(-2px);
+        }
+
+        /* * ==========================================
+         * BLOCK 2: ABOUT US
+         * ==========================================
+         */
+        .about-section {
+            background-color: var(--white);
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            opacity: 0.8;
+        }
+
+        /* * ==========================================
+         * BLOCK 3: SERVICES
+         * ==========================================
+         */
+        .services-section {
+            background-color: var(--bg-light);
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border-bottom: 3px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+
+        /* * ==========================================
+         * BLOCK 4: OUR ADVANTAGES (Why Choose Us)
+         * ==========================================
+         */
+        .benefits-section {
+            background-color: var(--white);
+        }
+
+        .benefit-item {
+            margin-bottom: 30px;
+        }
+
+        .benefit-item h3 {
+            display: flex;
+            align-items: center;
+            font-size: 1.3rem;
+        }
+
+        .benefit-item h3::before {
+            content: '✓';
+            background: var(--secondary-color);
+            color: var(--white);
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            margin-right: 15px;
+        }
+
+        .image-block {
+            background: #ccc;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .image-block img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* * ==========================================
+         * BLOCK 5: OUR PROCESS
+         * ==========================================
+         */
+        .process-section {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        .process-section h2, .process-section p {
+            color: var(--white);
+        }
+
+        .process-section .section-title h2::after {
+            background: var(--white);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .step-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .step-number {
+            font-size: 4rem;
+            font-weight: 900;
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+
+        .step-card h3 {
+            color: var(--secondary-color);
+            margin-top: 10px;
+        }
+
+        /* * ==========================================
+         * BLOCK 6: CONTACT FORM & INFO
+         * ==========================================
+         */
+        .contact-section {
+            background-color: var(--white);
+            padding-bottom: 0;
+        }
+
+        .contact-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            background: var(--white);
+            margin-bottom: 80px;
+        }
+
+        .contact-info {
+            flex: 1;
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 50px;
+            min-width: 300px;
+        }
+
+        .contact-info h3 {
+            color: var(--white);
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-label {
+            display: block;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            opacity: 0.7;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .contact-form {
+            flex: 2;
+            padding: 50px;
+            min-width: 300px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* * ==========================================
+         * FOOTER
+         * ==========================================
+         */
+        footer {
+            background: var(--bg-dark);
+            color: #7f8c8d;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            color: #7f8c8d;
+        }
+
+        /* * ==========================================
+         * RESPONSIVE MEDIA QUERIES
+         * ==========================================
+         */
+        @media (max-width: 992px) {
+            h1 { font-size: 2.8rem; }
+            .grid-3, .grid-2 { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: 1fr; }
+            .image-block { order: -1; margin-bottom: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for single file */
+            h1 { font-size: 2.2rem; }
+            section { padding: 60px 0; }
+            .contact-wrapper { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Marina Fain <span>Arch</span></a>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#benefits">Why Us</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Defining the Architecture of Leisure & Entertainment</h1>
+            <p class="hero-subtitle">
+                Marina Fain Architectural Service LLC delivers world-class planning and design solutions specialized for the recreation, amusement, and hospitality industries. We turn visionary concepts into structural realities.
+            </p>
+            <a href="#contact" class="btn">Start Your Project</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Vision & Heritage</h2>
+            </div>
+            <div class="about-text" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p>
+                    Marina Fain Architectural Service LLC was founded on the belief that architecture should not only shelter but also entertain and inspire. Based in Denver, Colorado, we have established ourselves as a boutique firm specializing in the nuanced demands of the amusement and recreation sectors. 
+                </p>
+                <p>
+                    Our team combines rigorous structural engineering with creative spatial planning to design environments that captivate visitors while maximizing operational efficiency. We understand that in the leisure industry, every square foot must contribute to the guest experience.
+                </p>
+                <p>
+                    From high-traffic amusement parks to serene recreational retreats, our approach integrates local geography with innovative design principles. We navigate complex zoning and safety regulations inherent to public entertainment venues, ensuring a seamless path from drafting to grand opening. 
+                </p>
+                <p>
+                    At Marina Fain, we don't just design buildings; we curate atmospheres that foster joy and engagement.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Specialized Architectural Services</h2>
+                <p>Tailored solutions for the unique challenges of the leisure industry.</p>
+            </div>
+            <div class="grid-3">
+                <article class="service-card">
+                    <span class="service-icon">🏛️</span>
+                    <h3>Recreational Facility Planning</h3>
+                    <p>
+                        We provide comprehensive master planning for indoor and outdoor recreational complexes. Our designs prioritize traffic flow, safety protocols, and visitor engagement metrics to create high-functioning leisure environments. This includes feasibility studies and site analysis specific to entertainment zoning.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-icon">🎡</span>
+                    <h3>Amusement & Theme Park Design</h3>
+                    <p>
+                        Our firm specializes in the structural integration of rides, attractions, and guest amenities. We work closely with engineers to ensure that thematic elements are supported by robust architecture that meets strict safety standards. We focus on immersive storytelling through spatial design.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-icon">🌿</span>
+                    <h3>Landscape & Public Space Architecture</h3>
+                    <p>
+                        We design transitional spaces that connect built environments with the natural world, essential for modern resorts and parks. Our approach balances aesthetic beauty with environmental sustainability and durability. We create gathering spaces that encourage social interaction and extended dwell times.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <div class="grid-2">
+                <div class="image-block">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Modern Architecture Office">
+                </div>
+                <div class="benefits-content">
+                    <div class="section-title" style="text-align: left; margin-bottom: 2rem;">
+                        <h2>Why Partner With Marina Fain?</h2>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>Sector-Specific Expertise</h3>
+                        <p>
+                            Unlike generalist firms, we possess deep knowledge of the specific codes, flow requirements, and operational needs of the amusement and recreation industries. We anticipate challenges before they arise.
+                        </p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <h3>Regulatory Compliance & Safety</h3>
+                        <p>
+                            We navigate the complex landscape of public safety regulations and zoning laws in Denver and beyond. Our designs are strictly compliant, ensuring a smooth approval process for your venture.
+                        </p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <h3>Sustainable Leisure Solutions</h3>
+                        <p>
+                            We implement eco-friendly design strategies that reduce operational costs for large-scale facilities. From energy-efficient lighting systems to sustainable materials, we build for the future.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>From Concept to Concrete</h2>
+                <p>Our streamlined workflow ensures transparency and precision at every stage.</p>
+            </div>
+            <div class="process-steps">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h3>Discovery & Feasibility</h3>
+                    <p>
+                        We begin by analyzing your site and business goals to determine architectural viability. This phase includes zoning verification, initial budget estimation, and conceptual sketching to align our vision with your operational needs.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h3>Design & Documentation</h3>
+                    <p>
+                        Our team develops detailed blueprints, 3D renderings, and technical specifications. We rigorously coordinate with structural and electrical engineers to produce a comprehensive construction document set ready for permitting.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h3>Administration & Handover</h3>
+                    <p>
+                        During construction, we provide active oversight to ensure the build remains true to the design intent. We handle contractor queries and final inspections to guarantee the facility is ready for public launch.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Let's Build Something Extraordinary</h2>
+                <p>Ready to discuss your next project? Reach out to our team today.</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="info-item">
+                        <span class="info-label">Corporate Office</span>
+                        <div class="info-value">
+                            2685 S Dayton Way APT 371<br>
+                            Denver, CO 80231-3970<br>
+                            United States
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Electronic Mail</span>
+                        <div class="info-value">
+                            <a href="mailto:info@marinafainarchitecturalservice.pro" style="color: white; text-decoration: none;">
+                                info@marinafainarchitecturalservice.pro
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Office Hours</span>
+                        <div class="info-value">
+                            Mon - Fri: 9:00 AM - 6:00 PM<br>
+                            Sat - Sun: Closed
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Project Type</label>
+                            <select id="subject" class="form-control">
+                                <option value="">Select an option</option>
+                                <option value="commercial">Commercial Recreation</option>
+                                <option value="park">Amusement Park</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us about your project goals..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Marina Fain Architectural Service LLC. All Rights Reserved.</p>
+            <p style="font-size: 0.8rem; opacity: 0.6;">
+                Denver, CO &bull; info@marinafainarchitecturalservice.pro
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
